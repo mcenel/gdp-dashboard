@@ -17,3 +17,7 @@ A simple Streamlit app showing the GDP of different countries in the world.
    ```
    $ streamlit run streamlit_app.py
    ```
+
+### Power BI multicanale FCR dataset
+
+The consolidated SQL query for Power BI is available at `exports/fcr_multicanale_powerbi.sql` and includes scenario codes and Italian labels for each calculation.
